@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-11T17:05:52.501Z",
+  "updatedAt": "2026-12-12T15:31:53.506Z",
   "items": [
+    {
+      "title": "What’s on tap next week? US retail sales and three big central bank decisions",
+      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+      "source": "Greg Michalowski",
+      "publishedAt": "2026-12-11T21:25:50.000Z",
+      "summary": "There is plenty on tap for the week of December 14–18. After this week’s Fed hike, the next question for US yields and the dollar is what the data say about inflation and demand. The forecasts call for a decline in headline producer prices and flat retail sales.",
+      "impactZh": "央行政策预期变化可能提升主要货币对波动，杠杆仓位的保证金与回撤压力上升。",
+      "impactEn": "Shifts in central-bank expectations may increase major-pair volatility and raise margin/drawdown pressure on leveraged positions.",
+      "summaryZh": "12月14日至18日这一周将有大量消息出炉。在美联储本周加息之后，美国国债收益率和美元汇率的下一个关注点将是经济数据将如何反映通胀和需求状况。市场预测显示，整体生产者价格指数将出现下滑，而零售销售数据将持平。",
+      "summaryEn": "There is plenty on tap for the week of December 14–18. After this week’s Fed hike, the next question for US yields and the dollar is what the data say about inflation and demand. The forecasts call for a decline in headline producer prices and flat retail sales."
+    },
     {
       "title": "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
       "url": "https://investinglive.com/news/investinglive-european-session-wrap-post-fed-relief-fades-as-markets-brace-for-us-inflation-test/",
@@ -13,26 +24,15 @@
       "summaryEn": "Headlines: SNB leaves policy rate unchanged at 0% in December meeting, as widely expected SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates European stock market open: Tech jitters keep investors on edge after the Fed Nasdaq remains under pressure as Warsh says Fed isn't concerned about equity weakness, with focus…"
     },
     {
-      "title": "investingLive Asia-Pacific market news: Asia catches Wall Street's perfect storm",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
-      "source": "Eamonn Sheridan",
-      "publishedAt": "2026-12-11T04:45:32.000Z",
-      "summary": "Summary: The Kospi fell about 4.4% after triggering a sidecar, led by SK Hynix (down more than 7%) and Samsung (down about 5%). The Nikkei lost about 3.1%, and the Hang Seng and Shanghai fell about 1%. RBA researchers warned that an AI sell-off could spill over into Australian markets. UBS called the AI capex worries a matter of timing, not demand.",
-      "impactZh": "",
-      "impactEn": "",
-      "summaryZh": "摘要：受“侧车机制”触发影响，韩国KOSPI指数下跌约4.4%，其中SK海力士（下跌逾7%）和三星（下跌约5%）领跌。日经指数下跌约3.1%，恒生指数和上证指数均下跌约1%。RBA研究人员警告称，人工智能领域的抛售潮可能波及澳大利亚市场。瑞银表示，对人工智能资本支出的担忧只是时间问题，而非需求问题。",
-      "summaryEn": "Summary: The Kospi fell about 4.4% after triggering a sidecar, led by SK Hynix (down more than 7%) and Samsung (down about 5%). The Nikkei lost about 3.1%, and the Hang Seng and Shanghai fell about 1%. RBA researchers warned that an AI sell-off could spill over into Australian markets. UBS called the AI capex worries a matter of timing, not demand."
-    },
-    {
-      "title": "investingLive Americas FX news wrap 9 Dec: Fed hikes, yields fall and stocks recover late",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/",
+      "title": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
       "source": "Greg Michalowski",
-      "publishedAt": "2026-12-09T21:38:07.000Z",
-      "summary": "US stocks hit the skids after presser USD Technicals: The USD is higher vs all the major currencies. What has the moves done for the technicals Fed's Warsh: Business fixed investment is expanding at a remarkable pace FOMC dot plot and economic projections for December 2026 The full statement from the December 2026 Fed Decision.",
+      "publishedAt": "2026-12-11T22:19:13.000Z",
+      "summary": "Nasdaq rebounds, but U.S. stocks fall for the week What’s on tap next week? US retail sales and three big central bank decisions Bitcoin's bear market is brutal, but one major technical pattern is still intact.",
       "impactZh": "央行政策预期变化可能提升主要货币对波动，杠杆仓位的保证金与回撤压力上升。",
       "impactEn": "Shifts in central-bank expectations may increase major-pair volatility and raise margin/drawdown pressure on leveraged positions.",
-      "summaryZh": "美股在新闻发布会后大幅下挫 美元技术面：美元兑所有主要货币均走高。这一走势对技术面产生了什么影响？ 美联储的沃什：企业固定投资正以惊人的速度扩张 2026年12月FOMC点阵图及经济预测 2026年12月美联储决议的完整声明。",
-      "summaryEn": "US stocks hit the skids after presser USD Technicals: The USD is higher vs all the major currencies. What has the moves done for the technicals Fed's Warsh: Business fixed investment is expanding at a remarkable pace FOMC dot plot and economic projections for December 2026 The full statement from the December 2026 Fed Decision."
+      "summaryZh": "纳斯达克指数反弹，但美国股市本周仍以下跌收盘。下周有哪些值得关注的事件？美国零售销售数据以及三大央行的重要决议。比特币的熊市异常残酷，但一个主要的技术形态依然完好无损。",
+      "summaryEn": "Nasdaq rebounds, but U.S. stocks fall for the week What’s on tap next week? US retail sales and three big central bank decisions Bitcoin's bear market is brutal, but one major technical pattern is still intact."
     }
   ]
 }
