@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-17T07:44:19.437Z",
+  "updatedAt": "2026-12-18T06:28:35.721Z",
   "items": [
+    {
+      "title": "investingLive Americas market news wrap: Nvidia leads a monster stock market rebound",
+      "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/",
+      "source": "Adam Button",
+      "publishedAt": "2026-12-17T21:48:55.000Z",
+      "summary": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected ECB's Lagarde: Inflation to remain somewhat above target in 2028 US November housing starts 1.191m vs 1.254m expected Canada November PPI -2.9% vs -0.1% expected US November import price index +0.8% m/m vs -0.4% expected US initial claims for the current week 181K vs…",
+      "impactZh": "",
+      "impactEn": "",
+      "summaryZh": "欧洲央行在12月货币政策会议上如预期般将关键利率上调25个基点 欧洲央行行长拉加德表示： 2028年通胀率将略高于目标水平 美国11月新屋开工119.1万套，低于预期值125.4万套 加拿大11月生产者物价指数（PPI）为-2.9%，低于预期值-0.1% 美国11月进口价格指数环比上涨0.8%，好于预期值-0.4% 本周美国初请失业金人数为18.1万，相比……",
+      "summaryEn": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected ECB's Lagarde: Inflation to remain somewhat above target in 2028 US November housing starts 1.191m vs 1.254m expected Canada November PPI -2.9% vs -0.1% expected US November import price index +0.8% m/m vs -0.4% expected US initial claims for the current week 181K vs…"
+    },
     {
       "title": "investingLive Asia-Pacific market news: chip shares rebound",
       "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
@@ -13,26 +24,15 @@
       "summaryEn": "Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop the yen's slide? Nikkei jumps more than 2% as chip shares rebound, but foreign investors sell Korea AI finds a new route to Bitcoin's private keys, but it is far slower than the old one Gold may have a renewed source of support: fear that AI could break encryption Copper rises from a…"
     },
     {
-      "title": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/",
-      "source": "Greg Michalowski",
-      "publishedAt": "2026-12-16T21:30:39.000Z",
-      "summary": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards? BofA highlights three things to watch for a bottom in semiconductor stocks Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior Why Morgan Stanley isn't losing the faith in stock markets AI is about…",
-      "impactZh": "",
-      "impactEn": "",
-      "summaryZh": "英伟达拟以170亿美元收购Anthropic芯片业务，但股价仍低于关键水平 比特币技术面：卖方突破小时图支撑位。40,000美元关口是否将重现？ 美银指出观察半导体股见底的三大关键点 亚特兰大联储GDPNow第四季度预测为1.7%，此前为1.5% 摩根士丹利为何仍对股市保持信心 人工智能的本质在于……",
-      "summaryEn": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards? BofA highlights three things to watch for a bottom in semiconductor stocks Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior Why Morgan Stanley isn't losing the faith in stock markets AI is about…"
-    },
-    {
-      "title": "investingLive European session wrap: Dollar keeps climbing as stocks stay on shaky ground",
-      "url": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/",
-      "source": "Justin Low",
-      "publishedAt": "2026-12-16T12:16:27.000Z",
-      "summary": "Headlines: S&P 500 futures bounce again to start the day, but is it a case of déjà vu? Gold remains stuck in a tight range amid lack of major catalysts as focus shifts to US PMI data Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite UK inflation comes in a touch softer in November but the BOE is unlikely…",
-      "impactZh": "",
-      "impactEn": "",
-      "summaryZh": "头条新闻：标普500指数期货开盘再度反弹，但这难道是“似曾相识”的一幕？在缺乏重大催化因素的情况下，黄金价格仍陷于窄幅震荡区间，市场关注点已转向美国PMI数据；受紧缩的金融环境和疲软的股市持续拖累，比特币仍面临下行压力；英国11月通胀数据略有回落，但英国央行不太可能……",
-      "summaryEn": "Headlines: S&P 500 futures bounce again to start the day, but is it a case of déjà vu? Gold remains stuck in a tight range amid lack of major catalysts as focus shifts to US PMI data Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite UK inflation comes in a touch softer in November but the BOE is unlikely…"
+      "title": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
+      "source": "Eamonn Sheridan",
+      "publishedAt": "2026-12-18T04:18:22.000Z",
+      "summary": "Why is the yen still weak when Japan keeps raising interest rates? Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines: Japan plans higher company taxes by 2031 to help pay for a record defence buildup Bank of Japan raises interest rates to 1.50%, as widely expected ECB raises rates to 2.75%: why its own forecasts…",
+      "impactZh": "央行政策预期变化可能提升主要货币对波动，杠杆仓位的保证金与回撤压力上升。",
+      "impactEn": "Shifts in central-bank expectations may increase major-pair volatility and raise margin/drawdown pressure on leveraged positions.",
+      "summaryZh": "日本一直在加息，日元为何依然疲软？日本央行以7票赞成、2票反对的结果通过决议后，暗示将进一步加息：下次加息何时到来？其他头条新闻：日本计划到2031年提高企业税，以帮助支付创纪录的国防开支；日本央行如市场普遍预期将利率上调至1.50%；欧洲央行将利率上调至2.75%：为何其自身预测……",
+      "summaryEn": "Why is the yen still weak when Japan keeps raising interest rates? Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines: Japan plans higher company taxes by 2031 to help pay for a record defence buildup Bank of Japan raises interest rates to 1.50%, as widely expected ECB raises rates to 2.75%: why its own forecasts…"
     }
   ]
 }
