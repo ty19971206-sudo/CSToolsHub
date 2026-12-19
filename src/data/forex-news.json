@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-18T07:09:49.721Z",
+  "updatedAt": "2026-12-19T06:05:05.020Z",
   "items": [
+    {
+      "title": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
+      "url": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/",
+      "source": "Giuseppe Dellamotta",
+      "publishedAt": "2026-12-18T12:39:39.000Z",
+      "summary": "Articles: MetaTrader 5 (MT5) Explained: Features, Setup & First Trade Nasdaq futures jumped 3.7%. Is it too late to buy? Key levels for prop traders & day traders today How have interest rate expectations changed after this week's events? ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say…",
+      "impactZh": "央行政策预期变化可能提升主要货币对波动，杠杆仓位的保证金与回撤压力上升。",
+      "impactEn": "Shifts in central-bank expectations may increase major-pair volatility and raise margin/drawdown pressure on leveraged positions.",
+      "summaryZh": "文章：MetaTrader 5（MT5）详解：功能、设置与首次交易 纳斯达克期货飙升3.7%。现在买入是否为时已晚？今日自营交易员与日内交易者的关键价位 本周事件后，市场对利率的预期发生了哪些变化？随着通胀担忧持续，欧洲央行决策者仍未排除再次加息的可能性，但最终决定权在于数据……",
+      "summaryEn": "Articles: MetaTrader 5 (MT5) Explained: Features, Setup & First Trade Nasdaq futures jumped 3.7%. Is it too late to buy? Key levels for prop traders & day traders today How have interest rate expectations changed after this week's events? ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say…"
+    },
     {
       "title": "investingLive Americas market news wrap: Nvidia leads a monster stock market rebound",
       "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/",
@@ -11,17 +22,6 @@
       "impactEn": "",
       "summaryZh": "欧洲央行在12月货币政策会议上如预期般将关键利率上调25个基点 欧洲央行行长拉加德表示： 2028年通胀率将略高于目标水平 美国11月新屋开工119.1万套，低于预期值125.4万套 加拿大11月生产者物价指数（PPI）为-2.9%，低于预期值-0.1% 美国11月进口价格指数环比上涨0.8%，好于预期值-0.4% 本周美国初请失业金人数为18.1万，相比……",
       "summaryEn": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected ECB's Lagarde: Inflation to remain somewhat above target in 2028 US November housing starts 1.191m vs 1.254m expected Canada November PPI -2.9% vs -0.1% expected US November import price index +0.8% m/m vs -0.4% expected US initial claims for the current week 181K vs…"
-    },
-    {
-      "title": "investingLive Asia-Pacific market news: chip shares rebound",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
-      "source": "Eamonn Sheridan",
-      "publishedAt": "2026-12-17T04:31:06.000Z",
-      "summary": "Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop the yen's slide? Nikkei jumps more than 2% as chip shares rebound, but foreign investors sell Korea AI finds a new route to Bitcoin's private keys, but it is far slower than the old one Gold may have a renewed source of support: fear that AI could break encryption Copper rises from a…",
-      "impactZh": "",
-      "impactEn": "",
-      "summaryZh": "前瞻：日本央行预计将于周五将利率上调至1.5%，但这能否阻止日元贬值？日经指数因芯片股反弹而大涨逾2%，但外国投资者抛售韩国股市；人工智能发现了一条获取比特币私钥的新途径，但速度远低于旧方法；黄金可能获得新的支撑：市场担忧人工智能可能破解加密技术；铜价从……上涨",
-      "summaryEn": "Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop the yen's slide? Nikkei jumps more than 2% as chip shares rebound, but foreign investors sell Korea AI finds a new route to Bitcoin's private keys, but it is far slower than the old one Gold may have a renewed source of support: fear that AI could break encryption Copper rises from a…"
     },
     {
       "title": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
